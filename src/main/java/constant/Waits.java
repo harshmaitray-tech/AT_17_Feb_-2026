@@ -1,4 +1,4 @@
-//This changes is from main.
+// This changes is from main.
 
 package constant;
 

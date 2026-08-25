@@ -1,4 +1,5 @@
-package exceptions;
+// Handle Exceptions
+package exceptions; 
 
 public class InvalidBrowserSelection extends RuntimeException{
 

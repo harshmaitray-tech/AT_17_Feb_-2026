@@ -1,5 +1,4 @@
 package hooks;
-
 import base.WebTestBase;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
